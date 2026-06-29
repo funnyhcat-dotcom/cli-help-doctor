@@ -1,0 +1,21 @@
+{
+  "name": "cli-help-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for command-line help and README usability.",
+  "type": "module",
+  "bin": {
+    "cli-help-doctor": "bin/cli-help-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/cli-help-doctor.js examples/good.md --min-score 85 && node bin/cli-help-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["cli", "readme", "documentation", "developer-experience", "help", "dx"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/cli-help-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/cli-help-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/cli-help-doctor#readme"
+}
